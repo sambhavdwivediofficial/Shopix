@@ -43,6 +43,7 @@ body {
   font-family: 'Outfit', sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  user-select: none;
 }
 
 /* Custom select styling */
