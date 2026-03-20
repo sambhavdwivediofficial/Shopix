@@ -220,7 +220,7 @@ All prices are displayed in Indian Rupees (INR). Conversion from USD source data
 ```
 MIT License
 
-Copyright (c) 2025 Sambhav Dwivedi
+Copyright (c) 2026 Sambhav Dwivedi
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -247,4 +247,4 @@ SOFTWARE.
 
 **Sambhav Dwivedi**
 
-Website — (https://sambhavdwivedi.in/)
+Website —> https://sambhavdwivedi.in/
